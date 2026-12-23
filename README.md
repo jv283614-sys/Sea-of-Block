@@ -2,7 +2,7 @@
 
 Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a âncora, solte as velas e saia atrás de tesouros, monstros e navios fantasma, sozinho ou com até 3 amigos na mesma tripulação (4 jogadores).
 
-**[Baixar a versão 0.4.0 para Windows](../../releases/latest)**
+**[Baixar a versão 0.5.0 para Windows](../../releases/latest)**
 
 ![Navio ao pôr do sol](imagens/por_do_sol.jpg)
 
@@ -13,7 +13,11 @@ Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a 
 - **22 lugares para explorar:** porto, vulcão, ruínas, neve, forte, naufrágio e ilhotes.
 - **Lendas do mar:** Megalodonte, Kraken e navios fantasma.
 - **Clima:** pôr do sol, noite com lua, neblina, tempestade e furacão.
-- **Combate** em primeira ou terceira pessoa: golpes em sequência, defesa, mira e recarga.
+- **Mar vivo:** corais, algas, cardumes, golfinhos, tartarugas e baleias.
+- **Combate** em primeira ou terceira pessoa: golpes em sequência, defesa, esquiva, mira e recarga.
+- **Dez armas:** de alfange e florete a mosquete, arpão, facas de arremesso e bomba de pólvora.
+- **Canhões com cinco munições:** comum, corrente, incendiária, estilhaços e amaldiçoada.
+- **Instrumentos:** concertina, rabeca e tambor, que tocam juntos no mesmo compasso.
 - **Pescaria:** seis peixes, alguns só de noite, em alto-mar ou na tempestade.
 - **Patente de pirata:** de Grumete a Lenda Viva, com prêmio a cada subida.
 - **Gestos** para brincar com os amigos: acenar, dançar, sentar, comemorar, apontar e reverência.
@@ -26,11 +30,12 @@ Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a 
 | ![Kraken](imagens/kraken.jpg) | ![Navio fantasma](imagens/navio_fantasma.jpg) |
 | ![Âncora](imagens/ancora.jpg) | ![Tempestade](imagens/tempestade.jpg) |
 | ![Combate](imagens/combate.jpg) | ![Aparência](imagens/aparencia.jpg) |
+| ![Megalodonte](imagens/megalodonte.jpg) | ![Recife](imagens/recife.jpg) |
 | ![Pescaria](imagens/pescaria.jpg) | |
 
 ## Como instalar
 
-1. Baixe `SeaOfBlock_0.4.0_Windows.zip` em [Releases](../../releases/latest).
+1. Baixe `SeaOfBlock_0.5.0_Windows.zip` em [Releases](../../releases/latest).
 2. Extraia **a pasta inteira**. Não abra o jogo de dentro do zip.
 3. Abra `SeaOfBlock.exe`. Os outros arquivos da pasta precisam ficar ao lado dele.
 
@@ -57,7 +62,9 @@ Os computadores se ligam direto, então quem está na sala pode ver o endereço 
 | W A S D, Espaço, Shift | Andar, pular, correr |
 | E | Interagir: leme, canhão, cabrestante, baú, loja |
 | Botão esquerdo / direito | Atacar / defender ou mirar |
-| R | Recarregar |
+| R | Recarregar a arma ou carregar o canhão |
+| C | Esquivar |
+| 1 a 5 no canhão | Escolher a munição |
 | V | Primeira ou terceira pessoa |
 | 1 a 8 | Escolher item |
 | T + 1 a 6 | Gestos |
@@ -67,4 +74,4 @@ Os computadores se ligam direto, então quem está na sala pode ver o endereço 
 
 ## Situação
 
-Versão 0.4.0, em desenvolvimento. Requer Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan.
+Versão 0.5.0, em desenvolvimento. Requer Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan.
