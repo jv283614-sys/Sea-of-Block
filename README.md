@@ -2,7 +2,7 @@
 
 Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a âncora, solte as velas e saia atrás de tesouros, monstros e navios fantasma, sozinho ou com até 3 amigos na mesma tripulação (4 jogadores).
 
-**[Baixar a versão 0.7.0 para Windows](../../releases/latest)**
+**[Baixar a versão 0.8.0 para Windows](../../releases/latest)**
 
 ![Navio ao pôr do sol](imagens/por_do_sol.jpg)
 
@@ -14,7 +14,7 @@ Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a 
 - **Mapas do tesouro:** compare o desenho com a carta ou decifre o enigma, ache a ilha e cave no X.
 - **Pá e picareta:** cave em qualquer areia ou terra e quebre veios de cobre, ouro e pedras preciosas.
 - **Comércio em várias ilhas:** mercadores, quadros de missões e o Colecionador, que paga mais por tesouros.
-- **Lendas do mar:** Megalodonte, Kraken e navios fantasma.
+- **Lendas do mar:** Megalodonte, Kraken e navios fantasma. Nas ruínas, o Guardião de Pedra.
 - **Clima:** pôr do sol, noite com lua, neblina, tempestade e furacão.
 - **Bichos para capturar e vender:** galinha, porco, cabra, macaco, tartaruga, pinguim e cobra, com gaiola. Cuidado com javali, onça e escorpião.
 - **Fretes e encomendas:** leve carga para outra ilha no prazo ou traga o material que falta. O preço muda de ilha para ilha.
@@ -26,7 +26,9 @@ Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a 
 - **Pescaria:** seis peixes, alguns só de noite, em alto-mar ou na tempestade.
 - **Patente de pirata:** de Grumete a Lenda Viva, com prêmio a cada subida.
 - **Gestos** para brincar com os amigos: acenar, dançar, sentar, comemorar, apontar e reverência.
-- **Doze tipos de missão**, loja e estaleiro.
+- **Treze tipos de missão**, com escolta de navio, loja e estaleiro.
+- **Quatro guildas:** a reputação sobe com as missões e dá vantagens.
+- **Acontecimentos no mar:** gaivotas sobre destroços, garrafas com mapas, mercantes pedindo socorro e vulcões em erupção.
 - **Construção com blocos:** escadas, rampas de telhado, meia-laje, tijolo, mármore, palha, coral e vidro.
 - **Personagem personalizável:** mais de cem opções de rosto, roupa, capa e mascote de ombro, e seis trajes prontos.
 
@@ -40,10 +42,11 @@ Aventura pirata em mundo aberto, toda feita de blocos. Suba no seu navio, ice a 
 | ![Pescaria](imagens/pescaria.jpg) | ![Sereia](imagens/sereia.jpg) |
 | ![Bichos](imagens/bichos.jpg) | ![Escadas da ilha](imagens/escadas.jpg) |
 | ![Barracas](imagens/barracas.jpg) | ![Mapa do tesouro](imagens/mapa_tesouro.jpg) |
+| ![Guardião de Pedra](imagens/guardiao.jpg) | ![Guildas](imagens/guildas.jpg) |
 
 ## Como instalar
 
-1. Baixe `SeaOfBlock_0.7.0_Windows.zip` em [Releases](../../releases/latest).
+1. Baixe `SeaOfBlock_0.8.0_Windows.zip` em [Releases](../../releases/latest).
 2. Extraia **a pasta inteira**. Não abra o jogo de dentro do zip.
 3. Abra `SeaOfBlock.exe`. Os outros arquivos da pasta precisam ficar ao lado dele.
 
@@ -86,4 +89,4 @@ Os computadores se ligam direto, então quem está na sala pode ver o endereço 
 
 ## Situação
 
-Versão 0.7.0, em desenvolvimento. Requer Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan.
+Versão 0.8.0, em desenvolvimento. Requer Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan.
