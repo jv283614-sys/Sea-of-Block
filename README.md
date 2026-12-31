@@ -1,10 +1,53 @@
 # Sea of Block
 
-Comande um navio de blocos, persiga lendas do mar e dispute tesouros com outras frotas. Jogue sozinho ou forme uma tripulação de até seis pessoas.
+Comande um navio de blocos, persiga lendas do mar e dispute tesouros com outras frotas. Jogue sozinho ou forme uma tripulação de até oito pessoas.
 
-**[Baixar para Windows · 0.12.0 · 288 MB](https://github.com/jv283614-sys/Sea-of-Block/releases/download/v0.12.0/SeaOfBlock_0.12.0_Windows.zip)** · [Notas da versão](https://github.com/jv283614-sys/Sea-of-Block/releases/tag/v0.12.0) · [Versões anteriores](https://github.com/jv283614-sys/Sea-of-Block/releases)
+**[Baixar para Windows · 0.15.0 · 305 MB](https://github.com/jv283614-sys/Sea-of-Block/releases/download/v0.15.0/SeaOfBlock_0.15.0_Windows.zip)** · [Notas da versão](https://github.com/jv283614-sys/Sea-of-Block/releases/tag/v0.15.0) · [Versões anteriores](https://github.com/jv283614-sys/Sea-of-Block/releases)
 
-## 0.12.0 · A Lenda da Lua Azul
+## 0.15.0 · A Maré Devolve
+
+Três dias de vento bom, uma vela negra no horizonte e o seu navio no fundo do mar. A abertura do jogo agora conta como a sua tripulação foi parar na praia de Porto Candeia.
+
+![Troca de tiros de canhão na abertura](imagens/0.15.0/abertura-batalha.jpg)
+
+### Salas pela internet corrigidas
+
+O serviço público que apresenta os jogadores mudou as regras, e o convidado ficava preso em "conectando". A 0.15.0 corrige isso. **Todos na sala precisam da 0.15.0.** As versões anteriores deixaram de conectar pela internet.
+
+A sala agora comporta até oito pessoas.
+
+### Mais quadros por segundo
+
+Medido em um Ryzen 5 2400G com Vega 11, em 1280 × 720 e qualidade Média:
+
+| Lugar | Antes | 0.15.0 |
+|---|:---:|:---:|
+| Porto Candeia | 42 | 59 |
+| Cidade no fundo do mar | 30 | 51 |
+| Mergulho | 11 | 60 |
+
+### Lugares novos
+
+| Fortes | Faróis | Palafitas |
+|:---:|:---:|:---:|
+| ![Pátio de um forte pirata](imagens/0.15.0/forte.jpg) | ![Farol do Vento Norte](imagens/0.15.0/farol.jpg) | ![Palafitas da Maré Mansa](imagens/0.15.0/palafitas.jpg) |
+| 14 fortes com guarnição, cela, paiol e aposento do comandante | 8 faróis com escada até o alto | 8 vilas sobre a água |
+
+### Viagens, comércio e lendas
+
+- **Missões novas:** prisioneiros no forte, a luz que se apagou, defesa de porto em três levas e falta de mercadoria.
+- **Oferta e procura:** vender muito derruba o preço da ilha. Comprar encarece. O mercado se recupera com os dias.
+- **Corsários:** carga valiosa atrai abordagens. Recupere o que levaram antes que fujam.
+- **Quatro viagens lendárias:** o Último Canto do Ossário, a Noiva do Farol, as Três Luzes e a bússola de Gaspar, que leva ao Tridente das Correntes.
+- **Dueto do cais:** leve Dália até a escola de Mara e aprenda danças novas. **Segure U** para abrir a roda de gestos.
+- **Tomada de navios:** aborde, vença os defensores e assuma o leme.
+- **Pesca:** oito espécies, iscas e recordes. Mantenha o peixe na faixa verde.
+- **Tartaruga:** se o seu navio afundar, ela oferece carona até o porto. Você escolhe.
+- **Animações:** os personagens sentem o peso do corpo, seguem a roda do leme com as mãos e puxam os cabos mão por mão.
+
+![A onda leva a tripulação agarrada às tábuas](imagens/0.15.0/abertura-onda.jpg)
+
+## Da 0.12.0 · A Lenda da Lua Azul
 
 Na quarta noite de viagem, olhe para o céu às **19h30**. Quando a lua ficar azul, levante a âncora e deixe a costa para trás. Se vir uma crista azul entre as ondas, avise quem está nos canhões. Ness está rodeando o navio.
 
@@ -44,27 +87,21 @@ Cada primeira visita rende 180 moedas. Há guardiões, recursos e baús nas trê
 - **Companheiros e instrumentos.** A quinta página do **Q** reúne seus instrumentos. A sexta traz os comandos dos companheiros. Use **F6** para ver gestos e conquistas.
 - **Novas viagens.** Escolha entre três mundos salvos ou uma sessão temporária. Explore as missões dos cálices, aprenda uma dança em Forte Salgueiro ou monte uma base em Santa Névoa.
 
-### O que veio da 0.11.0
-
-A [0.11.0](https://github.com/jv283614-sys/Sea-of-Block/releases/tag/v0.11.0) trouxe as vozes em português brasileiro, o inventário por categorias e as cartas de navegação. Durante os testes, continuamos ajustando o áudio, os baús e a circulação nos navios. Essas melhorias foram reunidas na **0.12.0**, sem uma publicação intermediária.
-
-As vozes acompanham conversas, ataques e abordagens. Música, ambiente e efeitos baixam durante a fala e voltam ao volume escolhido em seguida. Descobertas de ilhas, avisos e mensagens de chat ficam sem narração.
-
 ## Como jogar no Windows
 
-1. [Baixe o ZIP da versão 0.12.0 para Windows de 64 bits](https://github.com/jv283614-sys/Sea-of-Block/releases/download/v0.12.0/SeaOfBlock_0.12.0_Windows.zip).
+1. [Baixe o ZIP da versão 0.15.0 para Windows de 64 bits](https://github.com/jv283614-sys/Sea-of-Block/releases/download/v0.15.0/SeaOfBlock_0.15.0_Windows.zip).
 2. Extraia a pasta inteira em um novo local. Mantenha os seis arquivos juntos.
-3. Abra a pasta `SeaOfBlock_0.12.0` e execute `SeaOfBlock.exe`.
+3. Abra a pasta `SeaOfBlock_0.15.0` e execute `SeaOfBlock.exe`.
 
 O jogo requer Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan. O executável ainda não tem assinatura digital. Antes de abrir um mundo antigo, guarde uma cópia de `%APPDATA%\Godot\app_userdata\Sea of Block\saves`. As posições de ilhas e destinos são atualizadas na primeira carga.
 
-Para jogar em grupo, todos precisam desta versão **0.12.0** com protocolo de rede 16.
+Para jogar em grupo, todos precisam desta versão **0.15.0** com protocolo de rede 17.
 
 Em **Configurações**, ajuste **Vozes de personagens** para mudar o volume das falas. O jogo inclui falas gravadas e usa as vozes locais do Windows para diálogos variáveis. Se faltar uma voz, o texto continua disponível.
 
 ## Jogar com amigos
 
-A sala comporta até seis pessoas, incluindo o anfitrião. Se a tripulação for maior que a capacidade do navio, o jogo escolhe uma embarcação maior.
+A sala comporta até oito pessoas, incluindo o anfitrião. Se a tripulação for maior que a capacidade do navio, o jogo escolhe uma embarcação maior.
 
 1. Em **Jogar Online**, escolha **Criar Sala**.
 2. Copie o código da sala e envie aos amigos.
@@ -99,6 +136,7 @@ No piano, **Tocar música do meu PC** aceita MP3, OGG Vorbis e WAV de até 12 Mi
 | Botão direito no canhão | Aproximar a mira |
 | Pá ou picareta na mão + clique | Cavar / quebrar pedra e minério |
 | N | Mapas do tesouro |
+| Segurar U e mover o mouse | Roda de gestos |
 | F6 ou T + 1 a 6 | Gestos e conquistas. F6 inclui as danças aprendidas |
 | E no arpão da proa | Puxar destroços que boiam à frente |
 | E perto de um bicho, com gaiola | Capturar para vender |
